@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Milano Cafe</title>
+    <link rel="stylesheet" href="css/styles.css">
+
+</head>
+<body>
+    <div class="container">
+        <div class="form-container login-container">
+            <form action="#">
+                <h1>Login</h1>
+                <input type="text" id="username" placeholder="Username">
+                <input type="password" id="password" placeholder="Password">
+                <div class ="content">
+                    <input type="checkbox" name="checkbox" id="checkbox">
+                    <label for="checkbox">Remember me</label>
+                </div>
+                <div class="passlink">
+                    <a href="#" id="forgot-password-link">Forgot password?</a>
+                </div>
+                <button>Login</button>
+            </form>
+            <p>Don't have an account?
+                <a href="#" id="register-link">Register</a>
+            </p>
+        </div>
+
+        <div class="form-container register-container">
+            <form action="#">
+                <h1>Create Account</h1>
+                <input type="text" id="username" placeholder="Username">
+                <input type="text" id="phone" placeholder="Phone">
+                <input type="email" id="email" placeholder="Email">
+                <input type="password" id="password" placeholder="Password">
+                <input type="password" id="re-password" placeholder="Confirm Password">
+                <button>Register</button>
+            </form>
+            <p>Already have an account?
+                <a href="#" id="login-link" >Login</a>
+            </p>
+        </div>
+
+        <div class="form-container forgot-password-container">
+            <form action="#">
+                <h1>Forgot Password</h1>
+                <input type="email" id="forgot-email" placeholder="Enter your email">
+                <button>Submit</button>
+            </form>
+            <p>Remembered your password?
+                <a href="#" id="back-to-login">Back to Login</a>
+            </p>
+        </div>
+        
+
+    </div>
+    <script src="JS/script.js"></script>
+</body>
+</html>

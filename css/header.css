@@ -1,0 +1,96 @@
+/* Reset mặc định */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Header */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #ffffff;
+    padding: 15px 30px;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+}
+
+/* Logo */
+.logo img {
+    width: 120px;
+    border: #000000 solid 1px;
+}
+
+/* Menu */
+.menu ul {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+.menu a {
+    text-decoration: none;
+    color: #000000;
+    font-weight: bold;
+    padding: 15px; /* Cố định padding */
+    transition: background 0.3s, color 0.3s;
+}
+
+.menu a:hover {
+    background-color: #000000;
+    color: #FFD700;
+    border-radius: 10px;
+}
+
+
+/* Others (Tìm kiếm, User, Giỏ hàng) */
+.others {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+/* Search box */
+.search-box {
+    display: flex;
+    align-items: center;
+    background: white;
+    border-radius: 5px;
+    padding: 5px;
+}
+
+.search-box input {
+    border:#000000 solid 1px;
+    border-radius: 15px;
+    padding: 5px;
+    outline: none;
+}
+
+.search-box i {
+    margin-left: 5px;
+    color: #2D2D2D;
+}
+
+/* Icon (User & Giỏ hàng) */
+.icon {
+    color: rgb(0, 0, 0);
+    font-size: 20px;
+    position: relative;
+}
+
+/* Giỏ hàng có số lượng */
+.cart-count {
+    background: red;
+    color: white;
+    border-radius: 50%;
+    padding: 3px 7px;
+    font-size: 12px;
+    position: absolute;
+    top: -10px;
+    right: -10px;
+}
